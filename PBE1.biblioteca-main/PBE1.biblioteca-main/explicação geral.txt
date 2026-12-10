@@ -1,0 +1,70 @@
+Front-End:
+usei o React com Vite que usamos desde sempre nas aulas
+comandos:
+npm create vite@latest front-biblioteca
+Escolhe o React e aperta enter
+Escolhe o Eslint e aperta enter
+Escolhe a linguagem Javascript e aperta enter
+digita cd front-biblioteca no terminal pra entrar na pasta do projeto
+Depois dá o comando npm run dev para rodar o front
+criei as pastas pages e components dentro da src que são as duas 
+outras pastas principais que contém os outros arquivos das outras páginas que não são a inicial
+
+http://localhost:5173/ é o endereço usado para visualizar o front no navegador
+---------------------------------------------------
+Back-end:
+cd "C:\Users\Aluno\Downloads\PBE1.biblioteca-main\PBE1.biblioteca-main\PBE1.biblioteca-main"
+npm install
+npm start ou  node src/server.js  ou  npm run dev pra rodar
+http://localhost:3000/api é o endereço usado para ver os json da api navegador
+
+GET http://localhost:3000/api — lista - aceita titulo, autor e ano como filtros.
+GET http://localhost:3000/api/livros/:id — consulta um livro.
+POST http://localhost:3000/api/livros — cadastra - requer token.
+PUT http://localhost:3000/api/livros/:id — atualiza - requer token.
+DELETE http://localhost:3000/api/livros/:id — remove - requer token.
+Foi criado o banco indicado por DB_NAME no arquivo .env e executado src/database/schema.sql nele. O arquivo cria as tabelas de usuários, livros e leitores.
+Todas as rotas de leitores requerem token
+essas informações aparecem também la no insomnia se eu consultar por lá
+
+GET /api/leitores — lista; aceita o filtro nome.
+GET /api/leitores/:id — consulta um leitor.
+POST /api/leitores — cadastra.
+PUT /api/leitores/:id — atualiza.
+DELETE /api/leitores/:id — remove.
+
+
+
+Professor, o que eu entendi no geral sobre back-end é que:
+Temos as requisições principais que são a get, post, put, delete
+e que usamos a API para fazer essas requisições HTTP que usamos
+Então usamos o Insomnia para testar se essas requisições estão funcionando de fato.
+Aqui aparentemente o CRUD está funcionando ok, até pela interface podemos ver que 
+conseguimos excluir com sucesso um usuário e ele realmente é excluído na tela, quando editamos o nome
+ou alguma informação ele também é atualizado na hora e se apertamos f5 no teclado, continua
+mantendo o último resultado na tela.
+a criação de conta também funciona, o login também, eu reparei que nos códigos do front foram usados 
+bastante os hooks que você nos ensina 
+a bastante tempo. Como o useState e o useEffect 
+que são pra alternar entre estados e para fazer algo quando a aplicação inicia ou finaliza
+As funções assíncronas com await eu usei bastante também para fazer requisições
+que geralmente demoram um pouco para responder como buscar dados no servido
+e o await logo em seguida que é usado para esperar a resposta da requisição
+antes de continuar a execução do código
+também usamos bastante o try e catch que é para tratar erros sem parar
+a execução e só mostrar uma mensagem de erro ao invés de parar
+usei bastante também a importação das coisas, desde importar hooks até outras páginas que
+eram usadas no código, até api, enfim, pra realmente importar o que preciso usar no código.
+usei bastante o if ternário, alguns métodos do javascript que aprendemos em lógica, como o .map pra contar os dados do array, 
+o .lenght para contar os caracteres, 
+Usei muitas coisas que aprendemos e procurei simplificar isso nos códigos
+E de restante foi os componentes das páginas que usei e o html que usamos no return pra parte visual
+Eu aprendi muitas coisas nessa recuperação, mas inclusive a retomar conteúdos
+e analisar melhor os códigos pra não ficar extensos e voltar naquilo que já aprendi
+para reutilizar códigos feitos em aula.
+Enfim professor, eu não sei explicar com tanta formalidade nem de formas muito técnicas, mas acho que expliquei
+de uma forma que traduz um pouco com minhas palavras o que aprendi no geral.
+
+
+
+
