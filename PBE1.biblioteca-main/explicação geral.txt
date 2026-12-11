@@ -1,0 +1,4 @@
+Professor, o que eu entendi no geral sobre back-end é que:
+Temos as requisições principais que são a get, post, put, delete
+e que usamos a API para fazer requisições HTTP 
+Então usamos o Insomnia para testar se essas requisições estão funcionando de fato.
